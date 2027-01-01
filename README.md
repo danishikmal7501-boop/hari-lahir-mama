@@ -1,13 +1,16 @@
 # Laman Hari Lahir Mama
 
-Laman ucapan hari lahir ringkas, responsif dan boleh dibuka terus melalui pelayar web. Gambar Mama disimpan secara setempat dalam folder `assets`.
+Laman ucapan hari lahir ringkas, responsif dan boleh dibuka terus melalui pelayar web. Gambar Mama disimpan dalam folder `assets`.
 
 ## Terbitkan menggunakan GitHub Pages
 
-1. Buka **Settings → Pages** dalam repository.
-2. Di bahagian **Build and deployment**, pilih **Deploy from a branch**.
-3. Pilih branch `main` dan folder `/ (root)), kemudian tekan **Save**.
-4. Tunggu sehingga deployment selesai. Pautan laman web akan muncul di bahagian Pages.
+Workflow penerbitan automatik sudah disediakan di `.github/workflows/pages.yml`. Untuk mengaktifkan GitHub Pages kali pertama:
+
+1. Buka [Settings → Pages](https://github.com/danishikmal7501-boop/hari-lahir-mama/settings/pages).
+2. Pada **Build and deployment → Source**, pilih **GitHub Actions**.
+3. Simpan tetapan jika GitHub memaparkan butang **Save**.
+4. Buka tab **Actions** dan pastikan workflow **Deploy birthday website to GitHub Pages** berjalan hingga berjaya.
+5. Selepas deployment berjaya, laman boleh dibuka di https://danishikmal7501-boop.github.io/hari-lahir-mama/.
 
 ## Struktur fail
 
@@ -15,5 +18,6 @@ Laman ucapan hari lahir ringkas, responsif dan boleh dibuka terus melalui pelaya
 - `style.css` — reka bentuk responsif.
 - `script.js` — butang kejutan dan animasi konfeti.
 - `assets/mama.webp` — gambar Mama.
+- `.github/workflows/pages.yml` — penerbitan automatik GitHub Pages.
 
 Laman ini tidak menggunakan framework, pangkalan data atau library luaran.
